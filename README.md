@@ -46,4 +46,4 @@ I have been building production web and mobile applications in TypeScript and Re
 
 ## Get in touch
 
-I am open to senior frontend and full-stack roles. See my case studies and projects at **[jordantruong.vercel.app](https://jordantruong.vercel.app)**. The quickest way to reach me is [LinkedIn](https://linkedin.com/in/hoang-truong-349128204) or [email](mailto:tvhoang3005@gmail.com).
+I am open to senior frontend and full-stack roles. See my case studies at **[jordantruong.vercel.app](https://jordantruong.vercel.app)**. The quickest way to reach me is [LinkedIn](https://linkedin.com/in/hoang-truong-349128204) or [email](mailto:tvhoang3005@gmail.com).
