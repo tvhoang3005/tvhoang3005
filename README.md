@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://jordantruong.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-jordantruong.vercel.app-000000?logo=vercel&logoColor=white"></a>
   <a href="https://linkedin.com/in/hoang-truong-349128204"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-hoang--truong-0A66C2?logo=linkedin&logoColor=white"></a>
   <a href="mailto:tvhoang3005@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-tvhoang3005%40gmail.com-D14836?logo=gmail&logoColor=white"></a>
 </p>
@@ -45,4 +46,4 @@ I have been building production web and mobile applications in TypeScript and Re
 
 ## Get in touch
 
-I am open to senior frontend and full-stack roles. The quickest way to reach me is [LinkedIn](https://linkedin.com/in/hoang-truong-349128204) or [email](mailto:tvhoang3005@gmail.com).
+I am open to senior frontend and full-stack roles. See my case studies and projects at **[jordantruong.vercel.app](https://jordantruong.vercel.app)**. The quickest way to reach me is [LinkedIn](https://linkedin.com/in/hoang-truong-349128204) or [email](mailto:tvhoang3005@gmail.com).
