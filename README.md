@@ -15,11 +15,15 @@
 
 ## About me
 
-I have been building production web and mobile applications in TypeScript and React since 2019. I own features from requirements to release, and I care about the work that makes everything after it cheaper: clear architecture, test coverage, observability and clean upgrade paths.
+I keep high-traffic React and React Native codebases shippable by retiring legacy stacks, hardening SLOs, and owning product slices from spec to rollout. I have worked on production applications since 2019, and daily with product and engineering teams in Australia since 2024.
 
-- **Now:** Senior Frontend Developer on an Australian online marketplace, owning the Partnerships domain across a React/Remix web platform, a React Native app and internal admin tools. I also build the APIs, database changes, tracing and SLOs behind my features.
-- **Before:** led a Next.js 12 → 13 upgrade and raised Lighthouse scores to 90+ at Persol Tech Studio, and defined the frontend architecture and conventions for every project at WeAI Education & Technology.
-- **How I use AI:** I use Claude Code every day as a tool, and every change still goes through my own review and tests. I publish the workflows I rely on as open-source plugins.
+- **Now:** Senior Frontend Developer at hipages Group, an Australian online marketplace. I own the Partnerships domain across the React/Remix web platform, the React Native app and internal admin tools.
+  - Led [Perks](https://jordantruong.vercel.app/case-studies/braze-partner-offers) on web and mobile, with partner offers that marketing updates in Braze without a code change. It helped the domain beat its 2026 commercial target.
+  - Moved every Partnerships page [from React to Remix](https://jordantruong.vercel.app/case-studies/migrating-to-remix) in two sprints.
+  - Moved four flows off a [legacy platform](https://jordantruong.vercel.app/case-studies/retiring-a-legacy-platform) and removed about 25,000 lines of code.
+- **Before:** at Persol Tech Studio, I led the [upgrade from Next.js 12 to 13](https://jordantruong.vercel.app/case-studies/nextjs-upgrade-lighthouse) and raised Lighthouse performance scores to 90+ on key pages. At WeAI Education & Technology, I defined the frontend architecture for all projects and built the single sign-on that every platform uses.
+- **What I care about:** the things that compound, such as performance budgets, test coverage and clean upgrade paths. I also mentor engineers.
+- **How I use AI:** I use Claude Code every day as a tool, and every change still goes through my own review and tests. I publish the workflows I rely on as [open-source plugins](https://github.com/tvhoang3005/claude-marketplace).
 
 ## Featured projects
 
